@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jahar PCs - Grupo Exclusivo</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+        background:#0b0f14;
+        color:#fff;
+        line-height:1.6;
+    }
+
+    .hero{
+        min-height:100vh;
+        background: 
+            linear-gradient(rgba(5,10,15,0.85), rgba(5,10,15,0.92)),
+            url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=80');
+        background-size:cover;
+        background-position:center;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    .hero-content{
+        max-width:900px;
+    }
+
+    .hero h1{
+        font-size:3rem;
+        margin-bottom:20px;
+        color:#ffffff;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    .hero p{
+        font-size:1.2rem;
+        color:#d7d7d7;
+        max-width:700px;
+        margin:0 auto 35px;
+    }
+
+    .cta-button{
+        display:inline-block;
+        background:linear-gradient(90deg,#00c26e,#00f5a0);
+        color:#05110d;
+        text-decoration:none;
+        padding:22px 45px;
+        font-size:1.1rem;
+        font-weight:bold;
+        border-radius:50px;
+        box-shadow:0 10px 20px rgba(0,245,160,0.3);
+        transition:0.3s ease;
+        text-transform: uppercase;
+    }
+
+    .cta-button:hover{
+        transform:scale(1.05);
+        box-shadow:0 15px 30px rgba(0,245,160,0.5);
+    }
+
+    .section{
+        padding:80px 20px;
+        max-width:1100px;
+        margin:auto;
+    }
+
+    .section h2{
+        text-align:center;
+        font-size:2.2rem;
+        margin-bottom:50px;
+        color:#00f5a0;
+    }
+
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:25px;
+    }
+
+    .card{
+        background:#161d27;
+        padding:40px 30px;
+        border-radius:20px;
+        border:1px solid rgba(0,245,160,0.1);
+        text-align:center;
+        transition:0.3s;
+    }
+
+    .card:hover{
+        border-color:#00f5a0;
+        background:#1c2532;
+    }
+
+    .icon{
+        font-size:3rem;
+        margin-bottom:20px;
+    }
+
+    .testimonial{
+        background:#111821;
+        border-radius:20px;
+        padding:40px;
+        margin-top:60px;
+        text-align:center;
+        font-style: italic;
+        border: 1px dashed rgba(255,255,255,0.1);
+    }
+
+    footer{
+        padding:50px 20px;
+        text-align:center;
+        background:#06090d;
+        border-top:1px solid #1a212b;
+    }
+
+    .legal{
+        font-size:0.85rem;
+        color:#666;
+        margin-top:20px;
+    }
+
+    @media (max-width:768px){
+        .hero h1{ font-size:2.2rem; }
+        .cta-button{ width:100%; }
+    }
+</style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>O Setup de Elite para o Trader que Não Aceita Delay.</h1>
+        <p>Conecte-se à Jahar PCs e tenha acesso a equipamentos de alta performance e insights exclusivos para dominar o mercado.</p>
+        <a class="cta-button" href="https://chat.whatsapp.com/BG8Mh1IKU1w2CBqrRkXRcQ?mode=hqctcli" target="_blank">
+            Entrar no Grupo VIP
+        </a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Diferenciais Jahar PCs</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Alta Performance</h3>
+            <p>Máquinas prontas para análise de dados em tempo real sem travamentos.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>Foco no Trader</h3>
+            <p>Hardware otimizado para quem opera no mercado esportivo profissional.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Comunidade</h3>
+            <p>Networking com especialistas em hardware e trading de alto nível.</p>
+        </div>
+    </div>
+
+    <div class="testimonial">
+        "O setup da Jahar mudou minha velocidade de reação. Essencial para quem leva o trading a sério."
+        <br><br>
+        <strong>— M. Silva, Trader Esportivo</strong>
+    </div>
+</section>
+
+<footer>
+    <p><strong>Jahar PCs</strong> – Excelência em Hardware & Performance</p>
+    <div class="legal">
+        Este site não é afiliado ao Facebook ou Google. Todos os direitos reservados.
+    </div>
+</footer>
+
+</body>
+</html>
